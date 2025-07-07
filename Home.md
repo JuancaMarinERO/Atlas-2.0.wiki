@@ -9,4 +9,11 @@ la invasión de la especie Thunbergia alata (Ojo de Poeta), es un problema realm
 
 ![Invasión de Thunbergia Alata en la Universidad Nacional de Colombia, facultad de biología](https://github.com/user-attachments/assets/2c4785d0-f9b4-4be1-b1ab-0b5b5f811d17)
 
-Invasión de Thunbergia Alata en la Universidad Nacional de Colombia, facultad de biología
+**Palabras clave: Drone, herbicida, Thunbergia Alata, plantas invasoras**
+
+**Poster -> faltante**
+
+**Imagen tipo banner de la implementación del proyecto (resultado final)**
+
+**Vídeo del proyecto**
+
